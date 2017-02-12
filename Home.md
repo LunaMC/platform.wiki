@@ -1,6 +1,6 @@
 ## Topics
 
- * [Plugin Registration](Plugin Registration) (Coming Soon)
+ * [Plugin Registration](Plugin Registration)
  * [Write a Platform Plugin](Write a Platform Plugin) (Coming Soon)
  * [System Properties](System Properties)
  * [Configure Logging](Configure Logging) (Coming Soon)
