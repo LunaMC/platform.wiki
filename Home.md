@@ -1,8 +1,8 @@
 ## Topics
 
- * [Plugin Registration](Plugin Registration)
- * [Write a Platform Plugin](Write a Platform Plugin)
+ * [Plugin Registration](Plugin Registration) (Coming Soon)
+ * [Write a Platform Plugin](Write a Platform Plugin) (Coming Soon)
  * [System Properties](System Properties)
- * [Configure Logging](Configure Logging)
- * [Custom PluginManager](Custom PluginManager)
- * [Custom ServiceManager](Custom ServiceManager)
+ * [Configure Logging](Configure Logging) (Coming Soon)
+ * [Custom PluginManager](Custom PluginManager) (Coming Soon)
+ * [Custom ServiceManager](Custom ServiceManager) (Coming Soon)
