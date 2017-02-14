@@ -20,7 +20,7 @@ An `plugins.xml` file without any plugins registered:
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://lunamc.io/plugin/1.0 http://static.lunamc.io/xsd/plugin-1.0.xsd">
 
-    <plugin impl="io.lunamc.demo.DemoPlugin" file="plugins/demo.jar">
+    <plugin id="demo-plugin" file="plugins/demo.jar">
         <security>
             <permissions>
                 <permission impl="java.util.PropertyPermission" name="io.lunamc.demo.*" action="read" />
@@ -35,7 +35,7 @@ An `plugins.xml` file without any plugins registered:
 
 The example registration will...
 
- * ... register a new plugin class `io.lunamc.demo.DemoPlugin` which is located in the `plugins/demo.jar` file
+ * ... register a new plugin `demo-plugin` which is located in the `plugins/demo.jar` file
  * ... grants this plugin a permission `java.util.PropertyPermission`
 
 ## `plugin-<version>.xsd` over HTTPS
