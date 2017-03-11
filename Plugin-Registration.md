@@ -42,4 +42,4 @@ The example registration will...
 
 You can also get the `plugin-<version>.xsd` file over https from:
 
-> https://s3.eu-central-1.amazonaws.com/static.lunamc.io/xsd/server-1.0.xsd
+> https://d3jv49cf6ecg2t.cloudfront.net/xsd/server-1.0.xsd
